@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Budget Request — T4M Demo</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div data-include="components/header.html"></div>
+
+  <main class="container">
+    <h1 class="page-title">Budget Request</h1>
+
+    <form id="budgetForm" class="panel form">
+      <div class="form-row"><label for="bName">Name <span class="req">*</span></label><input id="bName" name="name" type="text" placeholder="Ex.: John" required /></div>
+      <div class="form-row"><label for="bPhone">Phone Number <span class="req">*</span></label><input id="bPhone" name="phone" type="tel" placeholder="Ex.: +351 987 654 321" required /></div>
+      <div class="form-row"><label for="bAddress">Address <span class="req">*</span></label><input id="bAddress" name="address" type="text" placeholder="Ex.: Almirante Reis Avenue" required /></div>
+      <div class="form-row"><label for="bPostal">Postal Code <span class="req">*</span></label><input id="bPostal" name="postal" type="text" placeholder="Ex.: 1150-008" required /></div>
+      <div class="form-row"><label for="bCity">City <span class="req">*</span></label><input id="bCity" name="city" type="text" placeholder="Ex.: Lisbon" required /></div>
+      <div class="form-row"><label for="bEmail">Email <span class="req">*</span></label><input id="bEmail" name="email" type="email" placeholder="Ex.: example@example.com" required /></div>
+      <div class="form-row"><label for="bBrand">Cellphone Brand <span class="req">*</span></label><input id="bBrand" name="brand" type="text" placeholder="Ex.: Apple" required /></div>
+      <div class="form-row"><label for="bModel">Cellphone Model <span class="req">*</span></label><input id="bModel" name="model" type="text" placeholder="Ex.: iPhone 12 Pro Max" required /></div>
+
+      <div class="form-row">
+        <label>Collection Service <span class="req">*</span></label>
+        <div class="inline">
+          <label class="radio"><input type="radio" name="collect" value="yes" required> <span>Yes</span></label>
+          <label class="radio"><input type="radio" name="collect" value="no"> <span>No</span></label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Picture 1 <span class="req">*</span></label>
+        <label class="file"><input type="file" id="pic1" name="pic1" accept="image/*" required><span class="file-btn">⬆ Upload File</span><span class="file-name">No file chosen</span></label>
+      </div>
+      <div class="form-row">
+        <label>Picture 2</label>
+        <label class="file"><input type="file" id="pic2" name="pic2" accept="image/*"><span class="file-btn">⬆ Upload File</span><span class="file-name">No file chosen</span></label>
+      </div>
+      <div class="form-row">
+        <label>Picture 3</label>
+        <label class="file"><input type="file" id="pic3" name="pic3" accept="image/*"><span class="file-btn">⬆ Upload File</span><span class="file-name">No file chosen</span></label>
+      </div>
+
+      <div class="form-row"><label for="bDesc">Problem Description <span class="req">*</span></label><textarea id="bDesc" name="description" rows="5" placeholder="Describe the problem…" required></textarea></div>
+
+      <div class="form-actions"><button class="btn-primary big">Submit Request</button></div>
+    </form>
+  </main>
+
+  <div data-include="components/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

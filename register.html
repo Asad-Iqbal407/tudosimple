@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register Account — T4M Demo</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div data-include="components/header.html"></div>
+
+  <div class="breadcrumb container">
+    <a href="index.html" class="crumb">Account</a>
+    <span class="sep">›</span>
+    <span class="crumb-current">Register</span>
+  </div>
+
+  <main class="container">
+    <h1 class="page-title">Register Account</h1>
+    <p class="lead">If you already have an account with us, please login at the <a href="#" class="link">login page</a>.</p>
+
+    <form id="registerForm" class="panel form">
+      <h2 class="form-section">Your Personal Details</h2>
+
+      <div class="form-row"><label for="firstName">First Name <span class="req">*</span></label><input id="firstName" name="firstName" type="text" placeholder="First Name" required /></div>
+      <div class="form-row"><label for="lastName">Last Name <span class="req">*</span></label><input id="lastName" name="lastName" type="text" placeholder="Last Name" required /></div>
+      <div class="form-row"><label for="email">E‑Mail <span class="req">*</span></label><input id="email" name="email" type="type" placeholder="E‑Mail" required /></div>
+      <div class="form-row"><label for="telephone">Telephone <span class="req">*</span></label><input id="telephone" name="telephone" type="tel" placeholder="Telephone" required /></div>
+      <div class="form-row"><label for="nif">NIF <span class="req">*</span></label><input id="nif" name="nif" type="text" placeholder="NIF" minlength="9" maxlength="9" required /></div>
+
+      <h2 class="form-section">Your Password</h2>
+      <div class="form-row"><label for="password">Password <span class="req">*</span></label><input id="password" name="password" type="password" placeholder="Password" minlength="6" required /></div>
+      <div class="form-row"><label for="password2">Password Confirm <span class="req">*</span></label><input id="password2" name="password2" type="password" placeholder="Password Confirm" minlength="6" required /></div>
+
+      <h2 class="form-section">Newsletter</h2>
+      <div class="form-row">
+        <label>Subscribe</label>
+        <div class="inline">
+          <label class="radio"><input type="radio" name="newsletter" value="yes"> <span>Yes</span></label>
+          <label class="radio"><input type="radio" name="newsletter" value="no" checked> <span>No</span></label>
+        </div>
+      </div>
+
+      <h2 class="form-section">Captcha</h2>
+      <div class="form-row">
+        <label>Please complete the captcha validation below <span class="req">*</span></label>
+        <label class="fake-captcha"><input type="checkbox" id="captcha"><span>I'm not a robot</span></label>
+      </div>
+
+      <div class="form-row agree-row">
+        <label></label>
+        <label class="agree"><input type="checkbox" id="agree"> <span>I have read and agree to the <a href="#">Privacy Policy and Data Protection</a></span></label>
+      </div>
+
+      <div class="form-actions"><button class="btn-primary big" id="continueBtn" disabled>Continue</button></div>
+    </form>
+  </main>
+
+  <div data-include="components/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

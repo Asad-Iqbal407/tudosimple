@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>T4M Demo — Home</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="home">
+  <!-- include header -->
+  <div data-include="components/header.html"></div>
+
+  <!-- The mega menu fragment is inside header.html and will be open on home -->
+
+  <main class="container page-intro">
+    <h2>Featured</h2>
+    <div id="productGrid" class="products-grid"></div>
+  </main>
+
+  <!-- include footer -->
+  <div data-include="components/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Show some featured (bestseller) products on the home grid
+    window.addEventListener('includes:ready', function(){
+      const grid = document.getElementById('productGrid');
+      if(!grid) return;
+      const featured = PRODUCTS.filter(p=>p.tags.includes('bestseller')).slice(0,8);
+      renderProducts(grid, featured, 'Featured');
+    }, {once:true});
+  </script>
+</body>
+</html>

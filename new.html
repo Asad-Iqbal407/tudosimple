@@ -1,0 +1,20 @@
+<!-- new.html -->
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>New — T4M Demo</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div data-include="components/header.html"></div>
+  <div class="breadcrumb container"><a class="crumb" href="index.html">Home</a><span class="sep">›</span><span class="crumb-current">New</span></div>
+  <main class="container">
+    <h1 class="page-title" id="productPageTitle">New</h1>
+    <div id="productGrid" class="products-grid"></div>
+  </main>
+  <div data-include="components/footer.html"></div>
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>window.addEventListener('includes:ready',()=>{ const g=document.getElementById('productGrid'); renderProducts(g, PRODUCTS.filter(p=>p.tags.includes('new')), 'New'); },{once:true});</script>
+</body></html>
